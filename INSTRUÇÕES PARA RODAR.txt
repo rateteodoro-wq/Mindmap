@@ -1,0 +1,16 @@
+1. **Vá até a pasta do projeto:**
+   ```powershell
+   cd "C:\Users\Rodrigo\Documents\Projetos Aplicativos\Mapa Mental"
+   ```
+
+2. **Inicie o servidor local:**
+   ```powershell
+   npm run dev
+   ```
+
+3. **Abra no seu navegador:**
+   Após rodar o comando acima, ele vai manter o servidor ativo. É só abrir o seu Chrome (ou navegador de preferência) e acessar:
+   👉 **http://localhost:5173**
+
+*(Dica: Enquanto você estiver usando o mapa mental, deixe a janela do PowerShell aberta rodando aquele comando. Quando quiser parar de usar, você pode fechar o PowerShell normalmente).*
+
